@@ -8782,7 +8782,7 @@
 		        "patch_path":"https://github.com/AkiraArtuhaxis/The-Jackbox-Survey-Scramble-Spanish/releases/latest/download/JSS-ES.zip",
                 "configuration": {
 						"version_origin":"repo_file",
-						"version_file":"https://raw.githubusercontent.com/AkiraArtuhaxis/The-Jackbox-Survey-Scramble-Spanish/main/ArchivoMS/jbg.config.jet",
+						"version_file":"https://raw.githubusercontent.com/AkiraArtuhaxis/The-Jackbox-Survey-Scramble-Spanish/main/Main/jbg.config.jet",
 						"version_property":"buildVersion"
 					},
                 "supported_platforms": ["windows","linux","mac"],
@@ -8901,7 +8901,7 @@
 		        "patch_path":"https://github.com/AkiraArtuhaxis/The-Jackbox-Survey-Scramble-Spanish/releases/latest/download/JSS-ES-MS.zip",
                 "configuration": {
 						"version_origin":"repo_file",
-						"version_file":"https://raw.githubusercontent.com/AkiraArtuhaxis/The-Jackbox-Survey-Scramble-Spanish/main/Main/jbg.config.jet",
+						"version_file":"https://raw.githubusercontent.com/AkiraArtuhaxis/The-Jackbox-Survey-Scramble-Spanish/main/ArchivoMS/jbg.config.jet",
 						"version_property":"buildVersion"
 					},
                 "supported_platforms": ["windows"],
@@ -9961,7 +9961,7 @@
                 "linux": "Launcher.sh"
             },
             "loader": {
-                "path": "loaders/fixl/default.zip",
+                "path": "loaders/fixl_ms/default.zip",
                 "version": "1.0.0"
             },
             "configuration": {
@@ -10055,8 +10055,8 @@
                         ]
                     },
                 "loader":{
-                    "path":"loaders/fixl/fakinitxl.zip",
-                    "version":"1.0.2"
+                    "path":"loaders/fixl_ms/fakinitxl.zip",
+                    "version":"1.0.3"
                 },
                 "launch_with_loaders":{
                     "steam":true,
