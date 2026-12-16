@@ -7137,8 +7137,8 @@
                             }
                         },
                         {
-                            "id": "hyperface",
-                            "linked_game": "hyperface_patch",
+                            "id": "hyperface_patch",
+                            "linked_game": "hyperface",
                             "name": "Hyperface",
                             "description": "",
                             "authors": "Artuhaxis (traducción)\n* Fixed Fun (imágenes)",
@@ -7480,8 +7480,8 @@
                             }
                         },
                         {
-                            "id": "hyperface_ms",
-                            "linked_game": "hyperface_patch_ms",
+                            "id": "hyperface_patch_ms",
+                            "linked_game": "hyperface_ms",
                             "name": "Hyperface",
                             "description": "",
                             "authors": "Artuhaxis (traducción)\n* Fixed Fun (imágenes)",
